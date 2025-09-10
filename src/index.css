@@ -1,0 +1,136 @@
+:root {
+  --bg-dark: #1e1e2f;
+  --bg-light: #ffffff;
+  --accent: #646cff;
+  --accent-hover: #4a50e0;
+  --text-dark: #222;
+  --text-light: #f9f9f9;
+  --card-bg: #2a2a3d;
+  --shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: var(--text-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+/* Container card */
+.todo-container {
+  background: var(--card-bg);
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+  width: 400px;
+  max-width: 90%;
+}
+
+/* Heading */
+.todo-container h4 {
+  margin-bottom: 1rem;
+  text-align: center;
+  font-size: 1.5rem;
+  letter-spacing: 0.5px;
+}
+
+/* Input box */
+.todo-container input {
+  width: 100%;
+  padding: 0.8rem;
+  border-radius: 8px;
+  border: none;
+  margin-bottom: 1rem;
+  font-size: 1rem;
+  background: #f9f9f9;
+  color: var(--text-dark);
+  box-shadow: inset 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Buttons */
+button {
+  border-radius: 8px;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.25s, transform 0.1s;
+  margin: 0.3rem;
+}
+
+button:hover {
+  transform: translateY(-2px);
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+button.add {
+  background: var(--accent);
+  color: #fff;
+}
+
+button.add:hover {
+  background: var(--accent-hover);
+}
+
+button.delete {
+  background: #e74c3c;
+  color: #fff;
+}
+
+button.delete:hover {
+  background: #c0392b;
+}
+
+button.done {
+  background: #27ae60;
+  color: #fff;
+}
+
+button.done:hover {
+  background: #1e8449;
+}
+
+button.all-done {
+  background: #f39c12;
+  color: #fff;
+  width: 100%;
+  margin-top: 1rem;
+}
+
+button.all-done:hover {
+  background: #d68910;
+}
+
+/* Todo List */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 0.8rem;
+  border-radius: 8px;
+  margin-bottom: 0.8rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+li span {
+  flex-grow: 1;
+  font-size: 1rem;
+}
+
+li span.done {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
